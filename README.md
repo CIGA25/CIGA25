@@ -30,4 +30,4 @@ Soy un profesional con una década de trayectoria dedicada a cerrar la brecha en
 
 | 📧 Email | 🔗 LinkedIn | 🎨 Portafolio |
 | :--- | :--- | :--- |
-| [cguasch20@gmail.com](mailto:cguasch20@gmail.com) | [Carlos Guasch Abraham](https://www.linkedin.com/in/carlos-guasch-abraham-862827134/) | [Portafolio]([https://www.behance.net/cguascha](https://carlosguaschabraham-ux.vercel.app/)) |
+| [cguasch20@gmail.com](mailto:cguasch20@gmail.com) | [Carlos Guasch Abraham](https://www.linkedin.com/in/carlos-guasch-abraham-862827134/) | [Portafolio](https://carlosguaschabraham-ux.vercel.app/) |
